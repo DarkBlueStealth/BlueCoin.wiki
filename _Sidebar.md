@@ -1,6 +1,6 @@
 # **Navigation**
 - [Home](https://github.com/DarkBlueStealth/BlueCoin/wiki)
-- [API](link here idk)
+- [API](https://github.com/DarkBlueStealth/BlueCoin/wiki/API)
   - [V1](https://github.com/DarkBlueStealth/BlueCoin/wiki/v1-API)
     - [Signup](link here idk)
     - [DeleteAccount](link here idk)
