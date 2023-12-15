@@ -1,5 +1,5 @@
 # **Navigation**
-- [Home](link here idk)
+- [Home](https://github.com/DarkBlueStealth/BlueCoin/wiki)
 - [API](link here idk)
   - [V1](link here idk)
     - [Signup](link here idk)
