@@ -3,7 +3,8 @@
 This was the original API that was used for the BlueCoin mining.
 
 You can use this via POST requests and JSON, for instance if you wanted to signup you would need to do something like this:
-```curl --request POST \
+```
+curl --request POST \
   --url https://darkbluestealth.pythonanywhere.com/ \
   --header 'Content-Type: application/json' \
   --header 'User-Agent: Roblox/Linux' \
