@@ -1,9 +1,9 @@
 # v1 API
 
-This was the original API that was used for the BlueCoin mining.
+This was the original API that was used for the **BlueCoin** system.
 
 You can use this via POST requests and JSON, for instance if you wanted to signup you would need to do something like this:
-```
+```bash
 curl --request POST \
   --url https://darkbluestealth.pythonanywhere.com/ \
   --header 'Content-Type: application/json' \
@@ -12,7 +12,19 @@ curl --request POST \
 ```
 
 * ## Signup
-> Blah blah
+> Creates an account on the **BlueCoin** database, which begins with 0 bluecoins.
+
+To create an account, use the following cURL command:
+
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"Signup", "Username":"wikitest", "Password":"PasswordHere"}'
+```
+
+Replace wikitest with your username and PasswordHere with your desired password (dont use your actual password for websites!!)
 
 * ## CheckHash
 > Blah blah blah
