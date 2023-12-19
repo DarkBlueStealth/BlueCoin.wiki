@@ -11,6 +11,6 @@
     - [VerifyUser](https://github.com/DarkBlueStealth/BlueCoin/wiki/v1-API#verifyuser)
     - [CheckBalance](https://github.com/DarkBlueStealth/BlueCoin/wiki/v1-API#checkbalance)
     - [ChangePassword](https://github.com/DarkBlueStealth/BlueCoin/wiki/v1-API#changepassword)
-  - [V2](link here idk)
+  - [V2](https://github.com/DarkBlueStealth/BlueCoin/wiki/V2)
     - [/v2/CheckLocalHash](link here idk)
     - [/v2/GetLocalHash](link here idk)
