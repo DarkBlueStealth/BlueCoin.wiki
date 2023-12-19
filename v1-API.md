@@ -27,25 +27,81 @@ curl --request POST \
 Replace wikitest with your username and PasswordHere with your desired password (dont use your actual password for websites!!)
 
 * ## CheckHash
-> Blah blah blah
+> Returns the payload of which to mine on.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"CheckHash", "Hash":"String"}'
+```
 
 * ## FoundHash
-> Why why why
+> Verifies if you have the correct nonce.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"FoundHash", "Username":"wikitest", "Hash":"String", "Nonce":"StringOrNumber","Outcome":"String"}'
+```
 
 * ## CheckBalance
-> Even more why
+> Returns the amount of coins the player owns (No, not Morsels.)
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"CheckBalance", "Username":"wikitest", "Password":"PasswordHere"}'
+```
 
 * ## Transaction
-> Why more why
+> Sends BlueCoin to the recipent.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"Transaction", "Username":"wikitest", "Password":"PasswordHere", "ReceivingUser":"wikitest2", "Coins":"0.00001"}'
+```
 
 * ## DeleteAccount
-> Help me ack
+> Deletes the account.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"DeleteAccount", "Username":"wikitest", "Password":"PasswordHere"}'
+```
 
 * ## VerifyUser
-> More useless methods
+> Verifies if user has correct password
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"VerifyUser", "Username":"wikitest", "Password":"PasswordHere"}'
+```
 
 * ## ChangePassword
-> Another one reee
+> Changes the password of a user.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"ChangePassword", "Username":"wikitest", "Password":"PasswordHere", "NewPassword":"NewPasswordHere"}'
+```
 
 * ## AccountValid
-> MORE? HELP ME
+> Checks if the requested username exists.
+```bash
+curl --request POST \
+  --url https://darkbluestealth.pythonanywhere.com/ \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: Roblox/Linux' \
+  --data '{"Method":"AccountValid", "Username":"wikitest"}'
+```
