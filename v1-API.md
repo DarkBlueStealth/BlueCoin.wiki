@@ -58,6 +58,7 @@ Codes:
 * 402: Wrong hash.
 
 As of 1/12/2024, you need 5 zeroes at the start of the hash.
+(NOTICE): Waste Of Space miners only need 3 zeroes at the start of the hash.
 
 * ## CheckBalance
 > Returns the amount of coins the player owns (No, not Morsels.)
